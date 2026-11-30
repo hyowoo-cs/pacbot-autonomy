@@ -18,7 +18,7 @@ Pathfinding and decision-making code I wrote as a member of the **Columbia Unive
 ```bash
 pip install -r requirements.txt
 pytest -q                 # run the tests
-python src/simulator.py   # run a simulated game
+python -m src.simulator   # run a simulated game
 ```
 
 ## Next steps
