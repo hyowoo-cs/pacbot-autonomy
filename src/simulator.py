@@ -1,7 +1,7 @@
 """Simple maze simulator for testing strategies."""
 
-from pathfinding import MazeGraph
-from strategy import PacBotStrategy
+from src.pathfinding import MazeGraph
+from src.strategy import PacBotStrategy
 
 def run_simulation():
     # 10x10 maze with some walls
