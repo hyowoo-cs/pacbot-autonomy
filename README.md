@@ -2,9 +2,9 @@
 
 [![CI](https://github.com/hyowoo-cs/pacbot-autonomy/actions/workflows/ci.yml/badge.svg)](https://github.com/hyowoo-cs/pacbot-autonomy/actions/workflows/ci.yml)
 
-Pathfinding and decision-making code I wrote as a member of the **Columbia University Robotics Club (CURC) PacBot software team**. PacBot is an intercollegiate competition in which a small autonomous robot navigates a physical Pac-Man maze, collects pellets, and avoids ghosts.
+Pathfinding and decision-making code for the **Columbia University Robotics Club (CURC) PacBot team**. PacBot is an intercollegiate competition in which a small autonomous robot navigates a physical Pac-Man maze, collects pellets, and avoids ghosts.
 
-> This repository holds my own software contributions. The team's full competition codebase is maintained separately by CURC.
+> This is a separate repository. The team's full competition codebase is maintained by CURC.
 
 ## Results
 
@@ -46,5 +46,3 @@ python -m src.benchmark --games 50
 - These are simulator results, not results on the physical robot. The mazes are random, not the official competition map, and the ghosts use a simple chase-or-wander rule.
 - There are no power pellets yet.
 - Next: connect to the competition game state and compare with the policies from the team's reinforcement-learning work.
-
-Developed with help from AI coding tools.
